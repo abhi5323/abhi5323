@@ -1,9 +1,8 @@
 # Hi there! 👋 I'm Abhishek V S
 
-🎓 B.Tech Information Technology Student  
-💻 Learning Python, Flutter, and Web Development  
-🌱 Always exploring new technologies and improving my programming skills.
-
+- 🎓 B.Tech Information Technology student from Kerala, India
+- 💻 Learning Python, Flutter, and Web Development
+- 🌱 Passionate about exploring new technologies and continuously improving my programming skills.
 ---
 
 ## 👨‍💻 About Me
@@ -16,17 +15,31 @@
 - 📚 Always open to learning new technologies
 
 ---
-
 ## 🛠️ Languages & Tools
+
+### 💻 Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### 🌐 Web Technologies
+
 ![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+### 📱 Frameworks & Databases
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### ⚙️ Tools
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
@@ -47,21 +60,13 @@
 ## 🌱 Currently Learning
 
 - Data Structures & Algorithms
-- Flutter Development
-- Python Projects
-- SQL & Database Management
-- Git & GitHub
+- Data Analytics
+- R language
 - Machine Learning Basics
+- Web Development
 
 ---
 
-## 📈 GitHub Stats
-
-![Abhishek's GitHub Stats](https://github-readme-stats.vercel.app/api?username=abhi5323&show_icons=true&theme=github_dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abhi5323&layout=compact&theme=github_dark)
-
----
 
 ## 🤝 Connect with Me
 
